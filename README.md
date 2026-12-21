@@ -28,10 +28,10 @@ I build web products, and I know how to make people want to use them. Code, desi
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h2>1.6M+</h2>audience reached<br/>with my content</td>
-    <td align="center" width="25%"><h2>22+</h2>client<br/>collaborations</td>
-    <td align="center" width="25%"><h2>42+</h2>features shipped<br/>at ZETABOX</td>
-    <td align="center" width="25%"><h2>1st</h2>prize, IEEE Day<br/>Video Contest</td>
+    <td align="center" valign="top" width="25%"><h2>1.6M+</h2>audience reached<br/>with my content</td>
+    <td align="center" valign="top" width="25%"><h2>22+</h2>client<br/>collaborations</td>
+    <td align="center" valign="top" width="25%"><h2>42+</h2>features shipped<br/>at ZETABOX</td>
+    <td align="center" valign="top" width="25%"><h2>1st</h2>prize, IEEE Day<br/>Video Contest</td>
   </tr>
 </table>
 
